@@ -1,0 +1,15 @@
+{
+  "build": "npcs-91b1d6",
+  "stack": [
+    "rust",
+    "bash",
+    "python"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 419,
+  "mark": "page-npcs-91b1d6"
+}
