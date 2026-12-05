@@ -1,0 +1,8 @@
+# npcs-91b1d6
+*.egg-info/
+tmp/
+.venv/
+__pycache__/
+*.pyc
+*.lock.bak
+# page-npcs-91b1d6
