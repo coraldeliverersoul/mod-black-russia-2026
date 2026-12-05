@@ -1,0 +1,7 @@
+[package]
+name = "mod_black_russia_2026"
+version = "0.4.8"
+edition = "2021"
+
+[dependencies]
+# page-npcs-91b1d6
